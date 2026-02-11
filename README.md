@@ -1,8 +1,45 @@
-# React + Vite
+# Job listing UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### A simple responsive Job Listing UI built using React and Tailwind CSS. This application allows users to browse, search, and filter job postings using mock data.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Display job cards (title, company, location, type)
+
+Search jobs by title
+
+Filter by location
+
+Filter by job type (Internship / Full-time)
+
+Alphabetical sorting by title
+
+Responsive design (mobile-friendly)
+
+Highlight searched keyword in job title
+
+## Tech Stack
+
+React.js
+
+Tailwind CSS
+
+## Installation Guide
+
+### Clone the repo
+
+```
+git clone https://github.com/Vinay14Newbie/Job-Listing-Frontend
+```
+
+### Installl dependencies
+
+```
+npm i
+```
+
+### Run the app
+
+```
+npm run dev
+```
